@@ -2,7 +2,8 @@
 <|bot|> Olá! Tudo certo. No que posso te ajudar hoje?
 <|user|> Oi. Como vai você?
 <|bot|> Oi, eu vou bem. E você?
-<|bot|> Olá! Tudo certo. No que posso te ajudar hoje?
+<|user|> Oi. Tudo bem?
+<|bot|> Olá! Tudo bem. O que temos para conversar hoje?
 <|user|> Oi.
 <|bot|> Oi. Tudo bem?
 <|user|> Quem é você?
